@@ -162,11 +162,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <h2>Have an online store project?</h2>
       <p>Tell us what you sell and where. We will reply with a proposal for how we would run it.</p>
       <dl class="contact">
-        <div><dt>Email</dt><dd>hello@amjking.com</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:hello@amjking.com">hello@amjking.com</a></dd></div>
         <div><dt>Company</dt><dd>AMJ King LLC</dd></div>
       </dl>
-      <p class="note">Sample email address, to be replaced.</p>
-    </div>
+          </div>
     <form id="f">
       <div class="row2">
         <label>Name<input id="n" required autocomplete="name"></label>
@@ -176,7 +175,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <select id="t"><option>New store</option><option>Existing store</option><option>Several stores</option><option>Other</option></select>
       </label>
       <label>Message<textarea id="m" placeholder="What you sell, which market, and what you need"></textarea></label>
-      <button class="btn p" type="submit">Send request</button>
+      <button class="btn p" type="submit">Send message</button>
       <div class="ok" id="ok" hidden></div>
     </form>
   </div>
@@ -185,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
     <span>© <span id="y"></span> AMJ King LLC. E‑commerce project management.</span>
-    <span>hello@amjking.com</span>
+    <a href="mailto:hello@amjking.com">hello@amjking.com</a>
   </div>
 </footer>
 
@@ -226,7 +225,7 @@ document.getElementById('why').innerHTML=why.map(([s,t])=>`<li>${chk}<div><stron
 document.getElementById('y').textContent=new Date().getFullYear();
 
 const f=document.getElementById('f'),ok=document.getElementById('ok');
-f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('n').value.trim();ok.textContent=`Thanks${n?', '+n:''}. This form is not connected yet, so nothing was sent. Please email us at hello@amjking.com.`;ok.hidden=false;});
+f.addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();const n=v('n'),em=v('e'),t=v('t'),m=v('m');const subj=`${t} - ${n}`;const body=`Name: ${n}\nEmail: ${em}\nProject type: ${t}\n\n${m}`;location.href=`mailto:hello@amjking.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;ok.textContent='Your email app should open with your message ready to send. If it does not, write to us at hello@amjking.com.';ok.hidden=false;});
 
 const s=document.getElementById('scene');
 const shops=[['#e0115f','Store EU'],['#5b8cff','Store US'],['#ffb020','Store UK'],['#2ec4a6','Store LATAM']];
