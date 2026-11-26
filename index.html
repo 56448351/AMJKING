@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="AMJ King LLC manages e-commerce projects across international markets: store launch, operations, suppliers, payments, marketing and reporting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23e0115f%27/%3E%3Cpath d=%27M9 7h4.6v18H9z%27 fill=%27%23fff%27/%3E%3Cpath d=%27M13.6 16L20 7h5.4l-6.4 9 6.7 9h-5.4z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
+<title>AMJ King LLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion (company landing), calm and professional
+   IDEA a control tower: one hub (the AK mark) running several storefronts abroad
+   PICTURE large SVG: crown hub linked to four browser-window storefronts with orders flowing
+   COLOUR oxford blue ground, white panels, magenta accent, pale blue support
+   TYPE Red Hat Display 900 + Red Hat Text
+   LAYOUT laptop: title left, scene right inside a full-bleed blue band; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0b1f4b,#e8edf8);--mute:light-dark(#4a5a80,#a9b5d3);--blue:#0b1f4b;--blue2:#163a85;--pale:light-dark(#e8eefb,#0f1d42);--mag:#e0115f;--line:light-dark(#d5ddef,#22335f);--panel:light-dark(#ffffff,#0c1838)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--blue);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto 40px}
+.logo{display:flex;align-items:center;gap:10px;font:900 20px "Red Hat Display",sans-serif;text-decoration:none}
+.logo svg{width:32px;height:32px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;opacity:.85;font-weight:500}
+nav ul a:hover{opacity:1;text-decoration:underline}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:900}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:#cdd7f0;max-width:34em;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn.p{background:var(--mag);color:#fff}
+.btn.p:hover{background:#c00e51}
+.btn.g{border-color:#5e77b8;color:#fff}
+.btn.g:hover{border-color:#fff}
+.fig{position:relative;min-height:400px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:0;margin-top:48px;border-top:1px solid #2a4580}
+.facts div{padding:18px 18px 0 0}
+.facts b{display:block;font:700 18px "Red Hat Display",sans-serif;color:#fff}
+.facts span{color:#a9b8de;font-size:15px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(30px,3.6vw,44px);font-weight:900}
+.sh p{color:var(--mute);margin:0;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card svg{width:44px;height:44px;margin-bottom:14px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute)}
+.how{background:var(--pale)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{border-top:4px solid var(--blue2);padding-top:18px}
+.steps li:last-child{border-color:var(--mag)}
+.steps b{display:block;font:900 42px "Red Hat Display",sans-serif;color:var(--blue2);line-height:1}
+:root[data-theme=dark] .steps b{color:#8fb0ff}
+.steps h3{font-size:20px;margin:10px 0 6px}
+.steps p{margin:0;color:var(--mute)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.why h2{font-size:clamp(30px,3.6vw,44px);font-weight:900;margin-bottom:16px}
+.why>div>p{color:var(--mute);font-size:17px}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.list li:first-child{border-top:1px solid var(--line)}
+.list svg{width:22px;height:22px;margin-top:2px}
+.list strong{display:block}
+.list span{color:var(--mute)}
+.cta{background:var(--blue);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.cta h2{font-size:clamp(32px,4vw,52px);font-weight:900}
+.cta p{color:#cdd7f0;font-size:17px}
+.contact{display:grid;gap:14px;margin-top:24px}
+.contact div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding-bottom:12px;border-bottom:1px solid #2a4580}
+.contact dt{color:#a9b8de}
+.contact dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+form{background:#fff;color:#0b1f4b;border-radius:16px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:16px "Red Hat Text",sans-serif;padding:12px 14px;border:1.5px solid #b9c5e2;border-radius:10px;background:#fff;color:#0b1f4b;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--mag);outline-offset:1px;border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .btn{justify-self:start;cursor:pointer;font-size:16px}
+.ok{background:#e9f7ef;color:#0d5b32;border-radius:10px;padding:12px 14px;font-size:15px}
+footer{background:#050d22;color:#a9b8de;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.note{font-size:13px;color:#8797c2;margin-top:10px}
+@media(max-width:900px){.hgrid,.why,.cgrid,.sh{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{min-height:340px}}
+@media(max-width:600px){.svc,.steps,.row2{grid-template-columns:minmax(0,1fr)}nav ul{gap:14px;font-size:15px}.fig{min-height:280px}.contact div{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){.flow{display:none}}
+</style>
+<style>img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<header class="hero band" id="home">
+  <nav>
+    <a class="logo" href="#home"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#e0115f"/><path d="M9 7h4.6v18H9z" fill="#fff"/><path d="M13.6 16L20 7h5.4l-6.4 9 6.7 9h-5.4z" fill="#fff"/><rect x="22" y="22" width="5" height="5" rx="1.5" fill="#0b1f4b"/></svg>AMJ King LLC</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">How we work</a></li>
+      <li><a href="#why-us">Why us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="wrap hgrid">
+    <div>
+      <h1>We run online stores across international markets</h1>
+      <p class="lead">AMJ King LLC manages e‑commerce projects from launch to daily operations. We build the store, coordinate payments, suppliers and shipping, and report clearly on how each one performs.</p>
+      <div class="btns">
+        <a class="btn p" href="#contact">Talk to us</a>
+        <a class="btn g" href="#services">Our services</a>
+      </div>
+    </div>
+    <div class="fig" id="scene" aria-label="Illustration: AMJ King hub connected to several online stores"></div>
+  </div>
+  <div class="wrap facts">
+    <div><b>Many stores, one team</b><span>A single point of control</span></div>
+    <div><b>International markets</b><span>Built for cross‑border selling</span></div>
+    <div><b>From idea to sale</b><span>Launch and daily operations</span></div>
+    <div><b>Clear reporting</b><span>Sales and margins per store</span></div>
+  </div>
+</header>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="sh">
+      <h2>Everything an online store needs to run</h2>
+      <p>We handle the operational side so every store sells consistently, using the same proven processes across the portfolio.</p>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band how" id="process">
+  <div class="wrap">
+    <div class="sh">
+      <h2>How we work</h2>
+      <p>A simple method we apply to every new project, from the first analysis to day‑to‑day management.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band" id="why-us">
+  <div class="wrap why">
+    <div>
+      <h2>A structure built for global e‑commerce</h2>
+      <p>AMJ King LLC is the company behind a portfolio of online stores. Running every project from one entity keeps things organised: one team, one set of processes and clean accounts for each store.</p>
+    </div>
+    <ul class="list" id="why"></ul>
+  </div>
+</section>
+
+<section class="band cta" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Have an online store project?</h2>
+      <p>Tell us what you sell and where. We will reply with a proposal for how we would run it.</p>
+      <dl class="contact">
+        <div><dt>Email</dt><dd>hello@amjking.com</dd></div>
+        <div><dt>Company</dt><dd>AMJ King LLC</dd></div>
+      </dl>
+      <p class="note">Sample email address, to be replaced.</p>
+    </div>
+    <form id="f">
+      <div class="row2">
+        <label>Name<input id="n" required autocomplete="name"></label>
+        <label>Email<input id="e" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Project type
+        <select id="t"><option>New store</option><option>Existing store</option><option>Several stores</option><option>Other</option></select>
+      </label>
+      <label>Message<textarea id="m" placeholder="What you sell, which market, and what you need"></textarea></label>
+      <button class="btn p" type="submit">Send request</button>
+      <div class="ok" id="ok" hidden></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© <span id="y"></span> AMJ King LLC. E‑commerce project management.</span>
+    <span>hello@amjking.com</span>
+  </div>
+</footer>
+
+<script>
+{
+const ic={
+ store:'<path d="M6 16h32l-3-8H9z" fill="#e0115f"/><rect x="8" y="16" width="28" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="18" y="24" width="8" height="12" fill="currentColor"/>',
+ ops:'<circle cx="22" cy="22" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="22" cy="22" r="3" fill="#e0115f"/><path d="M22 6v6M22 32v6M6 22h6M32 22h6M11 11l4 4M29 29l4 4M33 11l-4 4M11 33l4-4" stroke="currentColor" stroke-width="2.5"/>',
+ ship:'<rect x="4" y="12" width="22" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M26 18h8l6 6v6H26z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="33" r="4" fill="#e0115f"/><circle cx="33" cy="33" r="4" fill="#e0115f"/>',
+ pay:'<rect x="4" y="10" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="4" y="16" width="36" height="5" fill="currentColor"/><rect x="9" y="26" width="10" height="4" rx="1" fill="#e0115f"/>',
+ mkt:'<path d="M6 18v8h6l14 8V10L12 18z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 16c3 3 3 9 0 12" stroke="#e0115f" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ data:'<path d="M6 38h32" stroke="currentColor" stroke-width="2.5"/><rect x="9" y="24" width="6" height="12" fill="currentColor"/><rect x="19" y="16" width="6" height="20" fill="currentColor"/><rect x="29" y="8" width="6" height="28" fill="#e0115f"/>'
+};
+const svc=[
+ ['store','Store launch','Platform choice, catalogue, domain and design, set up and ready to sell.'],
+ ['ops','Daily operations','Orders, returns, customer service and product updates, run the same way in every store.'],
+ ['ship','Suppliers and shipping','We coordinate suppliers, warehouses and carriers so every order arrives on time.'],
+ ['pay','Payments and admin','Payment gateways, invoicing and cost control, all under the LLC.'],
+ ['mkt','Marketing and growth','Ads, social media and SEO tailored to each store\'s language and market.'],
+ ['data','Reporting','Sales, margins and trends for each store in a regular, easy‑to‑read report.']
+];
+document.getElementById('svc').innerHTML=svc.map(([k,h,p])=>`<article class="card"><svg viewBox="0 0 44 44" style="color:var(--ink)">${ic[k]}</svg><h3>${h}</h3><p>${p}</p></article>`).join('');
+const steps=[
+ ['Research','We study the product, the target market and the competition.'],
+ ['Build','We create the store, connect payments and set up logistics.'],
+ ['Launch','We go live, start the first campaigns and measure results.'],
+ ['Manage','We run and optimise the store every week, with reports.']
+];
+document.getElementById('steps').innerHTML=steps.map(([h,p],i)=>`<li><b>${i+1}</b><h3>${h}</h3><p>${p}</p></li>`).join('');
+const chk='<svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="10" fill="#e0115f"/><path d="M6 11l3.5 3.5L16 8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>';
+const why=[
+ ['One point of contact','Every store managed by the same team.'],
+ ['Repeatable processes','What works in one store is rolled out to the rest.'],
+ ['International focus','Our stores serve customers in multiple countries.'],
+ ['Clear accounts','Each project has its own numbers, always visible.']
+];
+document.getElementById('why').innerHTML=why.map(([s,t])=>`<li>${chk}<div><strong>${s}</strong><span>${t}</span></div></li>`).join('');
+document.getElementById('y').textContent=new Date().getFullYear();
+
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('n').value.trim();ok.textContent=`Thanks${n?', '+n:''}. This form is not connected yet, so nothing was sent. Please email us at hello@amjking.com.`;ok.hidden=false;});
+
+const s=document.getElementById('scene');
+const shops=[['#e0115f','Store EU'],['#5b8cff','Store US'],['#ffb020','Store UK'],['#2ec4a6','Store LATAM']];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight,cx=W/2,cy=H/2,narrow=W<480;
+ const bw=narrow?Math.min(130,W*.38):Math.min(170,W*.3),bh=bw*.68;
+ const pos=[[bw/2+4,bh/2+6],[W-bw/2-4,bh/2+6],[bw/2+4,H-bh/2-6],[W-bw/2-4,H-bh/2-6]];
+ const r=Math.min(W,H)*(narrow?.15:.17);
+ let o='';
+ pos.forEach(([x,y],i)=>{o+=`<path id="l${i}" d="M${cx} ${cy} L${x} ${y}" stroke="#2f4f96" stroke-width="2" stroke-dasharray="5 6"/>`;});
+ o+=`<circle cx="${cx}" cy="${cy}" r="${r*1.7}" fill="#12306e" opacity=".6"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#163a85" stroke="#5e77b8" stroke-width="2"/>`;
+ const k=r*1.1/32;
+ o+=`<g transform="translate(${cx-16*k} ${cy-22*k}) scale(${k})"><rect width="32" height="32" rx="8" fill="#e0115f"/><path d="M9 7h4.6v18H9z" fill="#fff"/><path d="M13.6 16L20 7h5.4l-6.4 9 6.9 9h-5.4z" fill="#fff"/><rect x="22" y="22" width="5" height="5" rx="1.5" fill="#0b1f4b"/></g>`;
+ o+=`<text x="${cx}" y="${cy+r*.72}" text-anchor="middle" fill="#fff" font-size="${narrow?12:14}" font-weight="700" font-family="Red Hat Display">AMJ King</text>`;
+ pos.forEach(([x,y],i)=>{
+  const [c,l]=shops[i],X=x-bw/2,Y=y-bh/2;
+  o+=`<g><rect x="${X}" y="${Y}" width="${bw}" height="${bh}" rx="8" fill="#fff"/><rect x="${X}" y="${Y}" width="${bw}" height="${bh*.18}" rx="8" fill="#dfe6f6"/><rect x="${X}" y="${Y+bh*.1}" width="${bw}" height="${bh*.08}" fill="#dfe6f6"/>`;
+  [0,1,2].forEach(d=>o+=`<circle cx="${X+10+d*9}" cy="${Y+bh*.09}" r="2.6" fill="${d?'#b9c5e2':c}"/>`);
+  o+=`<rect x="${X+8}" y="${Y+bh*.28}" width="${bw*.4}" height="${bh*.4}" rx="4" fill="${c}"/><rect x="${X+bw*.4+14}" y="${Y+bh*.3}" width="${bw*.45}" height="7" rx="3" fill="#0b1f4b"/><rect x="${X+bw*.4+14}" y="${Y+bh*.3+13}" width="${bw*.32}" height="6" rx="3" fill="#b9c5e2"/><rect x="${X+bw*.4+14}" y="${Y+bh*.3+25}" width="${bw*.24}" height="12" rx="6" fill="${c}"/>`;
+  o+=`<text x="${X+8}" y="${Y+bh-8}" fill="#0b1f4b" font-size="13" font-weight="700" font-family="Red Hat Text">${l}</text></g>`;
+  o+=`<circle class="flow" r="5" fill="${c}"><animateMotion dur="${2.6+i*.4}s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#l${i}"/></animateMotion></circle>`;
+ });
+ s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${o}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+
+</body>
+</html>
